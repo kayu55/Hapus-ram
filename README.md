@@ -40,3 +40,7 @@ screen -dmS badvpn7300 badvpn-udpgw --listen-addr 127.0.0.1:7300 --max-clients 2
 ps aux | grep badvpn | grep -v grep
 free -h
 ````
+### paksa del ussr ssh
+````
+pkill -9 -u qq; userdel -f -r qq; systemctl restart ssh; systemctl restart ws-epro 2>/dev/null
+````
